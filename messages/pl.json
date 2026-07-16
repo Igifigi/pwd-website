@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "about": "O nas",
+    "services": "Usługi",
+    "news": "Aktualności",
+    "team": "Zespół",
+    "documents": "Dokumenty",
+    "contact": "Kontakt"
+  },
+  "common": {
+    "readMore": "Czytaj więcej",
+    "comingSoon": "Wkrótce dostępne",
+    "learnMore": "Dowiedz się więcej",
+    "open": "Otwórz",
+    "switchLocale": "EN"
+  },
+  "footer": {
+    "tagline": "Wynajem sprzętu i wsparcie dla zawodów informatycznych.",
+    "sitemapTitle": "Mapa strony",
+    "followUs": "Śledź nas",
+    "companyDataNote": "Dane do faktur",
+    "rights": "Wszelkie prawa zastrzeżone."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Wynajem sprzętu i organizacja zawodów IT",
+      "title": "Powiedz, czego potrzebujesz. Resztą zajmiemy się my.",
+      "subtitle": "Kompleksowy wynajem i konfiguracja sprzętu komputerowego na zawody informatyczne oraz wsparcie w ich organizacji.",
+      "ctaPrimary": "Zobacz sprzęt",
+      "ctaSecondary": "Skontaktuj się"
+    },
+    "pillars": {
+      "title": "Czym się zajmujemy?",
+      "rentalTitle": "Wynajem sprzętu",
+      "rentalText": "Laptopy, monitory, klawiatury, myszki i kamery gotowe na zawody — w dużej liczbie sztuk i jednolitej konfiguracji.",
+      "orgTitle": "Organizacja zawodów",
+      "orgText": "Wsparcie logistyczne i techniczne przy organizacji zawodów informatycznych, ustalane indywidualnie pod wydarzenie.",
+      "setupTitle": "Konfiguracja i wsparcie",
+      "setupText": "Przygotowujemy sprzęt do pracy przed wydarzeniem i jesteśmy dostępni na miejscu, gdy coś wymaga wsparcia."
+    },
+    "trustedBy": {
+      "title": "Zaufali nam"
+    },
+    "quickInquiry": {
+      "title": "Potrzebujesz sprzętu?",
+      "subtitle": "Zostaw e-mail i kilka słów o tym, czego potrzebujesz — odezwiemy się w ciągu 24 godzin.",
+      "guarantee": "Odpowiadamy w ciągu 24 godzin."
+    },
+    "useCases": {
+      "title": "Dla kogo jesteśmy?",
+      "subtitle": "Dostarczamy sprzęt wszędzie tam, gdzie liczy się niezawodność i jednolita konfiguracja.",
+      "contest": {
+        "title": "Zawody programistyczne",
+        "text": "ICPC, olimpiady i inne zawody — dziesiątki identycznych stanowisk gotowych w jeden dzień."
+      },
+      "exam": {
+        "title": "Egzaminy i matury",
+        "text": "Wynajem laptopów na matury informatyczne, egzaminy certyfikacyjne i rekrutacje techniczne."
+      },
+      "hackathon": {
+        "title": "Hackathony i warsztaty",
+        "text": "Od kilku do kilkuset stanowisk na hackathon, jam game czy warsztaty kodowania."
+      },
+      "training": {
+        "title": "Szkolenia IT",
+        "text": "Jednolita flota laptopów na szkolenia firmowe, bootcampy i kursy techniczne."
+      }
+    },
+    "newsTeaser": {
+      "title": "Ostatnio u nas"
+    }
+  },
+  "about": {
+    "title": "O nas",
+    "intro": "Poznaliśmy się przy organizacji zawodów informatycznych i tak powstał pomysł na PWD Events.",
+    "historyTitle": "Nasza historia",
+    "historyText": "PWD Events powstało z inicjatywy osób, które poznały się przy organizacji zawodów informatycznych. Szybko okazało się, że środowisku brakuje jednostki, która zajmie się sprzętem i logistyką w sposób profesjonalny i powtarzalny. I właśnie tak narodził się pomysł na naszą firmę.",
+    "missionTitle": "Nasza misja",
+    "missionText": "Naszym nadrzędnym celem jest wspieranie sceny zawodów informatycznych w Polsce, Europie i na świecie. Zyski, które wypracowujemy, reinwestujemy w podnoszenie jakości kolejnych zawodów.",
+    "whyTitle": "Dlaczego my?",
+    "whyText": "Znamy zawody informatyczne od środka, czyli wiemy, jak duże znaczenie ma sprawny sprzęt i dobra logistyka, gdy liczy się każda minuta."
+  },
+  "services": {
+    "title": "Usługi",
+    "intro": "Wynajem sprzętu w jednolitej konfiguracji oraz wsparcie w organizacji zawodów informatycznych.",
+    "equipmentTitle": "Sprzęt do wynajęcia",
+    "equipmentIntro": "Poniżej znajdziesz sprzęt, który mamy obecnie w ofercie. Wszystko dostępne w dużej liczbie sztuk i jednolitej konfiguracji.",
+    "uspTitle": "Jednolita konfiguracja",
+    "uspText": "Mamy 110 laptopów z identycznymi podzespołami — taka sama specyfikacja sprzętu i systemu na każdym stanowisku. Bez niespodzianek w dniu zawodów. Powiedz nam, czego potrzebujesz, a my zadbamy o resztę.",
+    "uspCta": "Skontaktuj się",
+    "organizationTitle": "Organizacja zawodów",
+    "organizationText": "Zakres organizacji zawodów ustalamy indywidualnie — od pojedynczej konsultacji technicznej po pełną obsługę logistyczną wydarzenia. Napisz do nas, a wspólnie ustalimy, jak możemy pomóc.",
+    "organizationCta": "Zapytaj o organizację zawodów",
+    "quantityLabel": "sztuk"
+  },
+  "news": {
+    "title": "Aktualności",
+    "intro": "Co ostatnio u nas i na zawodach, które wspieramy.",
+    "empty": "Wkrótce pojawią się tu kolejne aktualności.",
+    "backToList": "Wróć do aktualności"
+  },
+  "team": {
+    "title": "Zespół",
+    "intro": "Kilka osób, które na co dzień dbają o sprzęt, logistykę i kontakt z klientami."
+  },
+  "documents": {
+    "title": "Dokumenty",
+    "intro": "Dokumenty i linki.",
+    "nextCloudTitle": "Nextcloud",
+    "nextCloudDesc": "Wewnętrzne narzędzie do współdzielenia plików.",
+    "nextCloudButton": "Otwórz Nextcloud",
+    "eBoardTitle": "eBoard",
+    "eBoardDesc": "Narzędzie do podpisywania umów i składania wniosków.",
+    "eBoardButton": "Otwórz eBoard",
+    "authentikTitle": "Authentik",
+    "authentikDesc": "Zarządzanie kontami i dostępem do usług PWD Events.",
+    "authentikButton": "Otwórz Authentik"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "intro": "Masz pytania? Napisz lub zadzwoń — odpowiadamy w ciągu 24h.",
+    "emailLabel": "E-mail",
+    "phoneLabel": "Telefon",
+    "ceoLabel": "Ignacy Świderski, prezes zarządu",
+    "ceoPhotoAlt": "Zdjęcie prezesa PWD Events",
+    "formTitle": "Napisz do nas"
+  },
+  "form": {
+    "name": "Imię i nazwisko",
+    "email": "E-mail",
+    "phone": "Telefon (opcjonalnie)",
+    "message": "Wiadomość",
+    "quickMessage": "W czym możemy pomóc?",
+    "quickMessagePlaceholder": "Np. 30 laptopów na zawody we Wrocławiu, 20-22 września",
+    "messagePlaceholder": "Opisz, czego potrzebujesz...",
+    "submit": "Wyślij",
+    "submitting": "Wysyłanie...",
+    "success": "Dziękujemy! Odezwiemy się w ciągu 24 godzin.",
+    "notConfigured": "Dziękujemy za wiadomość. Nasz formularz e-mail jest jeszcze w konfiguracji — napisz do nas bezpośrednio na maila.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie lub napisz do nas bezpośrednio.",
+    "errors": {
+      "required": "To pole jest wymagane.",
+      "invalidEmail": "Podaj poprawny adres e-mail.",
+      "tooShort": "Wiadomość jest zbyt krótka."
+    }
+  }
+}

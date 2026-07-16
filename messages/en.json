@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "news": "News",
+    "team": "Team",
+    "documents": "Documents",
+    "contact": "Contact"
+  },
+  "common": {
+    "readMore": "Read more",
+    "comingSoon": "Coming soon",
+    "learnMore": "Learn more",
+    "open": "Open",
+    "switchLocale": "PL"
+  },
+  "footer": {
+    "tagline": "Equipment rental and support for IT competitions.",
+    "sitemapTitle": "Sitemap",
+    "followUs": "Follow us",
+    "companyDataNote": "Invoicing details",
+    "rights": "All rights reserved."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Equipment rental & IT competition organization",
+      "title": "Tell us what you need. We'll take care of the rest.",
+      "subtitle": "End-to-end rental and setup of computer equipment for IT competitions, plus support in organizing the event itself.",
+      "ctaPrimary": "See the equipment",
+      "ctaSecondary": "Get in touch"
+    },
+    "pillars": {
+      "title": "What do we do?",
+      "rentalTitle": "Equipment rental",
+      "rentalText": "Laptops, monitors, keyboards, mice and cameras ready for competitions — in large quantities and a consistent configuration.",
+      "orgTitle": "Competition organization",
+      "orgText": "Logistical and technical support for organizing IT competitions, tailored individually for each event.",
+      "setupTitle": "Setup and support",
+      "setupText": "We prepare the equipment before the event and are available on-site when something needs attention."
+    },
+    "trustedBy": {
+      "title": "Trusted by"
+    },
+    "quickInquiry": {
+      "title": "Need equipment?",
+      "subtitle": "Leave your email and a few words about what you need — we'll get back to you within 24 hours.",
+      "guarantee": "We reply within 24 hours."
+    },
+    "useCases": {
+      "title": "Who are we for?",
+      "subtitle": "We supply equipment wherever reliability and consistent configuration matter.",
+      "contest": {
+        "title": "Programming competitions",
+        "text": "ICPC, olympiads and other competitions — dozens of identical stations ready in one day."
+      },
+      "exam": {
+        "title": "Exams and finals",
+        "text": "Laptop rental for computer science exams, certification tests and technical recruitment days."
+      },
+      "hackathon": {
+        "title": "Hackathons and workshops",
+        "text": "From a handful to hundreds of stations for a hackathon, game jam or coding workshop."
+      },
+      "training": {
+        "title": "IT training",
+        "text": "A uniform laptop fleet for corporate training, bootcamps and technical courses."
+      }
+    },
+    "newsTeaser": {
+      "title": "Recently"
+    }
+  },
+  "about": {
+    "title": "About us",
+    "intro": "We met while organizing IT competitions — that's how the idea for PWD Events was born.",
+    "historyTitle": "Our history",
+    "historyText": "PWD Events was founded by people who met while organizing IT competitions. It quickly became clear that the community lacked a team to handle equipment and logistics professionally and reliably. And that's how our company was born.",
+    "missionTitle": "Our mission",
+    "missionText": "Our overarching goal is to support the IT competition scene in Poland, Europe and worldwide. The profit we make is reinvested into raising the quality of future competitions.",
+    "whyTitle": "Why us?",
+    "whyText": "We know IT competitions from the inside — meaning we know how much reliable equipment and smooth logistics matter when every minute counts."
+  },
+  "services": {
+    "title": "Services",
+    "intro": "Equipment rental in a consistent configuration, plus support organizing IT competitions.",
+    "equipmentTitle": "Equipment for rent",
+    "equipmentIntro": "Below you'll find the equipment we currently offer. Everything available in large quantities and a consistent configuration.",
+    "uspTitle": "Consistent configuration",
+    "uspText": "We have 110 laptops with identical components — the same hardware and OS specification on every station. No surprises on competition day. Tell us what you need and we'll take care of the rest.",
+    "uspCta": "Get in touch",
+    "organizationTitle": "Competition organization",
+    "organizationText": "The scope of competition organization is agreed individually — from a single technical consultation to full event logistics. Write to us and we'll figure out together how we can help.",
+    "organizationCta": "Ask about organizing a competition",
+    "quantityLabel": "units"
+  },
+  "news": {
+    "title": "News",
+    "intro": "What we've been up to and at the competitions we support.",
+    "empty": "More news is coming soon.",
+    "backToList": "Back to news"
+  },
+  "team": {
+    "title": "Team",
+    "intro": "A few people who take care of equipment, logistics and client contact every day."
+  },
+  "documents": {
+    "title": "Documents",
+    "intro": "Documents and links.",
+    "nextCloudTitle": "Nextcloud",
+    "nextCloudDesc": "Internal tool for file sharing.",
+    "nextCloudButton": "Open Nextcloud",
+    "eBoardTitle": "eBoard",
+    "eBoardDesc": "Tool for signing contracts and submitting applications.",
+    "eBoardButton": "Open eBoard",
+    "authentikTitle": "Authentik",
+    "authentikDesc": "Account and access management for PWD Events services.",
+    "authentikButton": "Open Authentik"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Have questions? Write or call — we reply within 24h.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "ceoLabel": "Ignacy Świderski, President of the board",
+    "ceoPhotoAlt": "Photo of the PWD Events President",
+    "formTitle": "Write to us"
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "quickMessage": "How can we help?",
+    "quickMessagePlaceholder": "E.g. 30 laptops for a competition in Wrocław, September 20-22",
+    "messagePlaceholder": "Describe what you need...",
+    "submit": "Send",
+    "submitting": "Sending...",
+    "success": "Thank you! We'll get back to you within 24 hours.",
+    "notConfigured": "Thank you for your message. Our email form is still being set up — please write to us directly by email.",
+    "error": "Something went wrong. Please try again or write to us directly.",
+    "errors": {
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "tooShort": "Your message is too short."
+    }
+  }
+}
