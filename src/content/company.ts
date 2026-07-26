@@ -11,7 +11,7 @@ export const company = {
   krs: "0001175111",
   email: "kontakt@pwd.events",
   ceoEmail: "iswiderski@pwd.events",
-  phone: "+48 71 880 86 78",
+  phone: "+48 795 060 380",
   nextCloudUrl: "https://storage.pwd.events",
   eBoardUrl: "https://eboard.s3k.pl",
   authentikUrl: "https://sso.pwd.events",
