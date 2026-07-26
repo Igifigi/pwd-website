@@ -23,6 +23,7 @@ export const team: TeamMember[] = [
     },
     {
         id: "mateusz-masiarz",
+        slug: "mmasiarz",
         name: "Mateusz Masiarz",
         initials: "MM",
         photo: "/photos/mateusz.jpg",
