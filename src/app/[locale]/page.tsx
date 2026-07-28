@@ -79,6 +79,7 @@ export default async function HomePage({
           src="/photos/20260613-181156-R6E_3170.jpg"
           alt=""
           fill
+          sizes="100vw"
           className="object-cover object-[center_65%]"
         />
         {/* <div className="absolute inset-0 bg-[#1E4B8F]/75" /> */}
