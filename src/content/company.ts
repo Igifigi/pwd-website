@@ -9,7 +9,7 @@ export const company = {
   nip: "898-232-07-55",
   regon: "541823636",
   krs: "0001175111",
-  email: "kontakt@pwd.events",
+  email: "iswiderski@pwd.events",
   ceoEmail: "iswiderski@pwd.events",
   phone: "+48 71 880 86 78",
   nextCloudUrl: "https://storage.pwd.events",
