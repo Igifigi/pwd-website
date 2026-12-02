@@ -2,9 +2,38 @@ import type { NewsPost } from "@/types/content";
 
 export const news: NewsPost[] = [
   {
+    slug: "xxx-amppz-2026-nowy-sacz",
+    date: "2026-11-29",
+    title: {
+      pl: "Wsparliśmy jubileuszowe, XXX Akademickie Mistrzostwa Polski w Programowaniu Zespołowym",
+      en: "We supported the 30th Polish Collegiate Programming Contest (AMPPZ)",
+    },
+    excerpt: {
+      pl: "Pod koniec listopada byliśmy w Nowym Sączu na trzydziestej edycji AMPPZ. Dziękujemy organizatorom za zaproszenie i gratulujemy zwycięzcom.",
+      en: "At the end of November we were in Nowy Sącz for the 30th edition of AMPPZ. Thank you to the organisers for having us, and congratulations to the winners.",
+    },
+    body: {
+      pl: [
+        "Akademickie Mistrzostwa Polski w Programowaniu Zespołowym odbyły się po raz pierwszy w 1996 roku na Politechnice Poznańskiej. Trzydzieści lat później zawody po raz pierwszy trafiły do Nowego Sącza, a gospodarzem jubileuszowej edycji była Akademia WSB-NLU. Mieliśmy przyjemność wspierać tę edycję.",
+        "Drużyny przyjechały w piątek 27 listopada. Wieczorem w auli uczelni odbyło się otwarcie połączone z galą z okazji 30-lecia mistrzostw. W sobotę były wykłady i dwugodzinna sesja próbna w Hali Olimp, a w niedzielę o 9:00 ruszyły właściwe zawody.",
+        "Zasady są od lat te same: trzyosobowe drużyny, jeden komputer na zespół i pięć godzin na rozwiązanie jak największej liczby zadań. W tym roku zadań było 14, a wystartowało ponad 70 drużyn z uczelni i szkół średnich z całej Polski.",
+        "Tytuł Akademickich Mistrzów Polski zdobyła drużyna UWr 0 z Uniwersytetu Wrocławskiego: Rafał Mańczyk, Antoni Buraczewski i Adam Gąsienica-Samek. Rozwiązali 11 zadań. Tyle samo zadań rozwiązał zespół Staszic 1 z XIV LO im. Stanisława Staszica w Warszawie, który startował poza klasyfikacją akademicką i zajął pierwsze miejsce w rankingu ogólnym. Licealiści przed wszystkimi drużynami uczelnianymi to wynik, o którym będzie się mówić. Gratulujemy obu zespołom i wszystkim uczestnikom!",
+        "Dziękujemy Fundacji Rozwoju Informatyki, Akademii WSB-NLU, Centrum Badań i Programowania Akademii WSB-NLU oraz Kuźni Mistrzów Programowania za zaproszenie i bardzo dobrą organizację. Osobne podziękowania należą się jury, autorom zadań i wolontariuszom. Bez ich pracy nie byłoby tych zawodów. Do zobaczenia przy kolejnej edycji!",
+      ],
+      en: [
+        "The Polish Collegiate Programming Contest (Akademickie Mistrzostwa Polski w Programowaniu Zespołowym, AMPPZ) was first held in 1996 at Poznań University of Technology. Thirty years later the contest came to Nowy Sącz for the first time, with the WSB-NLU Academy hosting the anniversary edition. We were glad to support it.",
+        "Teams arrived on Friday, November 27. That evening the opening ceremony was combined with a gala celebrating 30 years of the championship. Saturday brought lectures and a two-hour practice session in Hala Olimp, and the main contest started on Sunday at 9:00.",
+        "The rules have stayed the same for years: teams of three, one computer per team, and five hours to solve as many problems as possible. This year there were 14 problems, and more than 70 teams from universities and secondary schools across Poland took part.",
+        "The title of Polish Collegiate Champions went to UWr 0 from the University of Wrocław: Rafał Mańczyk, Antoni Buraczewski and Adam Gąsienica-Samek, who solved 11 problems. Staszic 1 from XIV LO im. Stanisława Staszica in Warsaw also solved 11. Competing outside the academic classification, they finished first in the overall ranking. A high school team ahead of every university team is a result people will remember. Congratulations to both teams and to everyone who took part!",
+        "Thank you to the Foundation for Information Technology Development, the WSB-NLU Academy, the WSB-NLU Research and Programming Centre, and Kuźnia Mistrzów Programowania for inviting us and for running the event so well. Special thanks also go to the jury, the problem setters and the volunteers. Without their work there would be no contest. See you at the next edition!",
+      ],
+    },
+  },
+  {
     slug: "ejoi-2026-kowno",
     date: "2026-07-30",
     image: "/photos/ejoi1.jpg",
+    imagePosition: "50% 62%",
     title: {
       pl: "Dostarczyliśmy laptopy na EJOI 2026 w Kownie",
       en: "We provided laptops for EJOI 2026 in Kaunas",

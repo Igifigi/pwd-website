@@ -54,6 +54,7 @@ export default async function NewsDetailPage({
           <Image
             src={post.image}
             alt=""
+            style={{ objectPosition: post.imagePosition }}
             fill
             className="object-cover"
             priority

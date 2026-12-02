@@ -20,6 +20,7 @@ export async function NewsCard({ post }: { post: NewsPost }) {
             <Image
               src={post.image}
               alt=""
+              style={{ objectPosition: post.imagePosition }}
               fill
               className="object-cover transition-transform duration-300 group-hover:scale-105"
               sizes="(max-width: 640px) 100vw, 50vw"

@@ -37,6 +37,8 @@ export type NewsPost = {
   excerpt: Localized;
   body: Localized<string[]>;
   image?: string;
+  /** CSS object-position for the cover crop, e.g. "50% 62%". Defaults to center. */
+  imagePosition?: string;
 };
 
 export type DocumentEntry = {
