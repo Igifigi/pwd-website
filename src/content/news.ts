@@ -2,6 +2,31 @@ import type { NewsPost } from "@/types/content";
 
 export const news: NewsPost[] = [
   {
+    slug: "ejoi-2026-kowno",
+    date: "2026-07-30",
+    image: "/photos/ejoi1.jpg",
+    title: {
+      pl: "Dostarczyliśmy laptopy na EJOI 2026 w Kownie",
+      en: "We provided laptops for EJOI 2026 in Kaunas",
+    },
+    excerpt: {
+      pl: "Laptopy PWD Events posłużyły zawodnikom Europejskiej Olimpiady Informatycznej Juniorów na Litwie.",
+      en: "PWD Events laptops were used by contestants at the European Junior Olympiad in Informatics in Lithuania.",
+    },
+    body: {
+      pl: [
+        "W dniach 24-30 lipca 2026 w Kownie odbyła się jubileuszowa, 10. edycja Europejskiej Olimpiady Informatycznej Juniorów (EJOI). Około 100 młodych programistów z 25 krajów Europy rywalizowało w rozwiązywaniu zadań algorytmicznych.",
+        "Olimpiadę wspólnie zorganizowały Ukraina i Litwa: Ukraińska Federacja Programowania Olimpijskiego, Wydział Matematyki i Informatyki Uniwersytetu Wileńskiego, Wydział Informatyki Politechniki Kowieńskiej oraz Litewskie Towarzystwo Informatyczne.",
+        "PWD Events dostarczyło laptopy, na których zawodnicy pracowali podczas zawodów. Gratulujemy wszystkim uczestnikom i dziękujemy organizatorom za współpracę!",
+      ],
+      en: [
+        "On July 24-30, 2026, Kaunas hosted the 10th anniversary edition of the European Junior Olympiad in Informatics (EJOI). Around 100 young programmers from 25 European countries competed in solving algorithmic problems.",
+        "The olympiad was jointly organised by Ukraine and Lithuania: the Ukrainian Federation of Olympiad Programming, the Faculty of Mathematics and Informatics of Vilnius University, the Faculty of Informatics of Kaunas University of Technology, and the Lithuanian Computer Society.",
+        "PWD Events provided the laptops the contestants used during the competition. Congratulations to all participants, and thank you to the organisers for the collaboration!",
+      ],
+    },
+  },
+  {
     slug: "icpc-euc-2026-warszawa",
     date: "2026-02-08",
     image: "/photos/euc1.jpg",
