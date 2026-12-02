@@ -16,6 +16,7 @@ export async function Hero() {
         // src="/photos/20260613-123729-R6E_2625.jpg"
         alt=""
         fill
+        sizes="100vw"
         className="object-cover object-[center_70%]"
         priority
       />

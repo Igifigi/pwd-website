@@ -5,6 +5,6 @@ export const navItems: NavItem[] = [
   { key: "about", href: "/about" },
   { key: "services", href: "/services" },
   { key: "news", href: "/news" },
-  { key: "documents", href: "/documents" },
+//  { key: "documents", href: "/documents" },
   { key: "contact", href: "/contact" },
 ];

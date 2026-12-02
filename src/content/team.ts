@@ -23,6 +23,7 @@ export const team: TeamMember[] = [
     },
     {
         id: "mateusz-masiarz",
+        slug: "mmasiarz",
         name: "Mateusz Masiarz",
         initials: "MM",
         photo: "/photos/mateusz.jpg",
@@ -37,16 +38,16 @@ export const team: TeamMember[] = [
         },
         linkedin: "https://www.linkedin.com/in/mateusz-masiarz-216005308/",
     },
-    {
-        id: "jakub-rozek",
-        name: "Jakub Rożek",
-        initials: "JR",
-        photo: "/photos/kuba.jpg",
-        bio: {
-            pl: "Miejsce na Twoją historię: skąd zainteresowanie zawodami informatycznymi, czym zajmujesz się w PWD Events i co Cię motywuje.",
-            en: "Space for your story: how you got into IT competitions, what you do at PWD Events, and what motivates you.",
-        },
-    },
+//    {
+//        id: "jakub-rozek",
+//        name: "Jakub Rożek",
+  //      initials: "JR",
+    //    photo: "/photos/kuba.jpg",
+      //  bio: {
+        //    pl: "Miejsce na Twoją historię: skąd zainteresowanie zawodami informatycznymi, czym zajmujesz się w PWD Events i co Cię motywuje.",
+          //  en: "Space for your story: how you got into IT competitions, what you do at PWD Events, and what motivates you.",
+//        },
+ //   },
     {
         id: "kacper-misiaszek",
         slug: "kmisiaszek",
@@ -55,18 +56,18 @@ export const team: TeamMember[] = [
         photo: "/photos/kacper.jpg",
         email: "kmisiaszek@pwd.events",
         bio: {
-            pl: "Miejsce na Twoją historię: skąd zainteresowanie zawodami informatycznymi, czym zajmujesz się w PWD Events i co Cię motywuje.",
-            en: "Space for your story: how you got into IT competitions, what you do at PWD Events, and what motivates you.",
+            pl: "Cześć! W PWD Events jestem specialistą od sprzętu i oprogramowania. W wolnym czasie wspinam się po skałach.",
+            en: "Hi! In PWD Events I care about software and hardware. In my free time I enjoy mountain climbing.",
         },
     },
-    {
-        id: "pawel-dietrich",
-        name: "Paweł Dietrich",
-        initials: "PD",
-        photo: "/photos/pawel.jpg",
-        bio: {
-            pl: "Miejsce na opis pracy przy konfiguracji i utrzymaniu floty sprzętu.",
-            en: "Space to describe your work configuring and maintaining the equipment fleet.",
-        },
-    },
+  //  {
+    //    id: "pawel-dietrich",
+      //  name: "Paweł Dietrich",
+        //initials: "PD",
+//        photo: "/photos/pawel.jpg",
+  //      bio: {
+    //        pl: "Miejsce na opis pracy przy konfiguracji i utrzymaniu floty sprzętu.",
+      //      en: "Space to describe your work configuring and maintaining the equipment fleet.",
+        //},
+//    },
 ];
